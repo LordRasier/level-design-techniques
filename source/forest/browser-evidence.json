@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "keyboard": [
+    "walk",
+    "orbit",
+    "wall collision",
+    "door entry",
+    "examine",
+    "reset"
+  ],
+  "completion": true,
+  "return": true,
+  "camera": {
+    "ndc": [
+      -4.6325290840866397e-17,
+      -0.18251726493542408,
+      0.9869047936457538
+    ],
+    "faded": 27,
+    "fadedTrees": 0,
+    "roofVisible": false
+  },
+  "errors": [],
+  "network": [],
+  "screenshots": 4
+}

@@ -1,0 +1,35 @@
+{
+  "before": {
+    "trees": 150,
+    "meshes": 750,
+    "frames": 1359,
+    "bad": 429,
+    "covered": 3752,
+    "peak": 9,
+    "worst": {
+      "test": "trail",
+      "i": 17,
+      "position": [
+        0,
+        0,
+        16
+      ]
+    },
+    "recovered": 243,
+    "overlap": 18,
+    "stale": 0
+  },
+  "after": {
+    "trees": 150,
+    "solidBases": 150,
+    "meshes": 1050,
+    "frames": 1359,
+    "bad": 0,
+    "covered": 0,
+    "peak": 0,
+    "worst": null,
+    "recovered": 1267,
+    "overlap": 21,
+    "stale": 0
+  }
+}

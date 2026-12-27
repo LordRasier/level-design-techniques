@@ -1,0 +1,7 @@
+{
+  "name":"mosslight-house",
+  "private":true,
+  "scripts":{"build":"node build.cjs","test":"node test.cjs && node route-test.cjs","test:visibility":"node visibility-test.cjs"},
+  "dependencies":{"three":"0.180.0"},
+  "devDependencies":{"esbuild":"0.27.7","playwright":"1.59.1"}
+}

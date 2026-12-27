@@ -1,0 +1,11 @@
+const fs=require('fs'),path=require('path');
+const modules=path.resolve(path.dirname(require.resolve('three')),'../..');
+const esbuild=require('esbuild');
+const output=esbuild.buildSync({entryPoints:[path.join(__dirname,'game.js')],bundle:true,minify:true,format:'iife',nodePaths:[modules],write:false,legalComments:'inline'});
+const license=fs.readFileSync(path.join(modules,'three/LICENSE'),'utf8');
+fs.writeFileSync(path.join(__dirname,'THREE-LICENSE.txt'),license);
+const js=output.outputFiles[0].text.replace(/<\/script/gi,'<\\/script');
+const html=fs.readFileSync(path.join(__dirname,'shell.html'),'utf8').replace('/*BUNDLE*/',()=> '/* Three.js MIT license\n'+license+'*/\n'+js);
+fs.writeFileSync(path.join(__dirname,'../../Forest-House.html'),html);
+fs.writeFileSync(path.join(__dirname,'map.json'),JSON.stringify(require('./controller.cjs').MAP,null,2));
+console.log('Built offline Forest-House.html ('+html.length+' characters)');

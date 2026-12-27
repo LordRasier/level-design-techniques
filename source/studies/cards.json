@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "01",
+    "name": "Safe introduction",
+    "d": "B",
+    "refs": [
+      4,
+      6,
+      12
+    ],
+    "sym": "The first mistake costs a life.",
+    "two": "Put solid ground under the first wall jump.",
+    "three": "Give the first swing a walkable floor.",
+    "test": "Count practice attempts before the first forced restart.",
+    "title": "Safe introduction",
+    "a": "Pit under practice",
+    "b": "Practice floor",
+    "caption": "Keep the first miss recoverable. Save the pit for the test.",
+    "dim": "2D",
+    "family": "Learning & progression",
+    "slug": "01-Safe-introduction"
+  },
+  {
+    "id": "02",
+    "name": "Hazard preview",
+    "d": "B",
+    "refs": [
+      6,
+      7,
+      12
+    ],
+    "sym": "The first encounter is also the first warning.",
+    "two": "Show the crusher cycling beyond a grate.",
+    "three": "Open a window onto the next conveyor chamber.",
+    "test": "Ask players to predict the danger before they enter.",
+    "title": "Hazard preview",
+    "a": "Blind approach",
+    "b": "Viewing slot",
+    "caption": "Show a full crusher cycle before the player enters the bay.",
+    "dim": "2D",
+    "family": "Learning & progression",
+    "slug": "02-Hazard-preview"
+  },
+  {
+    "id": "03",
+    "name": "Gradual escalation",
+    "d": "B",
+    "refs": [
+      4,
+      11,
+      12
+    ],
+    "sym": "A familiar task suddenly needs expert precision.",
+    "two": "Increase gap width in steps, holding height fixed.",
+    "three": "Narrow the next three bridges progressively.",
+    "test": "Compare the failure rate at each step with the earlier spike.",
+    "title": "Gradual escalation",
+    "a": "Largest gap first",
+    "b": "Widen in steps",
+    "caption": "Keep the final demand. Change the order of the warm-up jumps.",
+    "dim": "2D",
+    "family": "Learning & progression",
+    "slug": "03-Gradual-escalation"
+  },
+  {
+    "id": "04",
+    "name": "Layered challenges",
+    "d": "B",
+    "refs": [
+      6,
+      7,
+      12
+    ],
+    "sym": "Players face two unfamiliar demands together.",
+    "two": "Place a belt and a saw separately before combining them.",
+    "three": "Rehearse a lift and a timed door in separate bays first.",
+    "test": "Compare errors in the combined room after each individual lesson.",
+    "title": "Layered challenges",
+    "a": "Both at once",
+    "b": "Rehearse apart",
+    "caption": "Introduce the moving gate and the pit separately before pairing them.",
+    "dim": "2D",
+    "family": "Learning & progression",
+    "slug": "04-Layered-challenges"
+  },
+  {
+    "id": "05",
+    "name": "Mechanic reversal",
+    "d": "2",
+    "refs": [
+      2,
+      11
+    ],
+    "sym": "Players press every switch without considering its effect.",
+    "two": "Move the floor blocks controlled by the switch beneath the exit.",
+    "three": "Relocate the same retractable bridge to the required crossing.",
+    "test": "Check whether players can explain why they bypassed the switch.",
+    "title": "Mechanic reversal",
+    "a": "Switch clears gate",
+    "b": "Switch drops floor",
+    "caption": "The same switch now removes support. Leave a way to avoid it.",
+    "dim": "2D",
+    "family": "Learning & progression",
+    "slug": "05-Mechanic-reversal"
+  },
+  {
+    "id": "06",
+    "name": "Second chance",
+    "d": "2",
+    "refs": [
+      10
+    ],
+    "sym": "A missed pickup leaves the introductory room permanently.",
+    "two": "Add a backstop that returns a rolling pickup.",
+    "three": "Curve a chute back across the player’s route.",
+    "test": "Measure recovery after an intentional first miss.",
+    "title": "Second chance",
+    "a": "Lost pickup",
+    "b": "Return stop",
+    "caption": "A single backstop brings the missed pickup back to the player.",
+    "dim": "2D",
+    "family": "Learning & progression",
+    "slug": "06-Second-chance"
+  },
+  {
+    "id": "07",
+    "name": "Action rhythm",
+    "d": "2",
+    "refs": [
+      8,
+      1
+    ],
+    "sym": "Equal demands blur into a tiring sequence.",
+    "two": "Group jumps into pairs with a longer stride between pairs.",
+    "three": "Space vaults in short runs separated by flat strides.",
+    "test": "Plot the time between actions and count unscheduled stops.",
+    "title": "Action rhythm",
+    "a": "Equal intervals",
+    "b": "Pairs and pauses",
+    "caption": "Move the same four gaps into short groups with a recovery stride.",
+    "dim": "2D",
+    "family": "Pacing & recovery",
+    "slug": "07-Action-rhythm"
+  },
+  {
+    "id": "08",
+    "name": "Breathing room",
+    "d": "B",
+    "refs": [
+      21,
+      7,
+      14
+    ],
+    "sym": "There is nowhere to pause between encounters.",
+    "two": "Insert a safe ledge after a chase.",
+    "three": "Add a quiet landing before the next arena.",
+    "test": "Verify that the player can stop and survey without taking damage.",
+    "title": "Breathing room",
+    "a": "No rest",
+    "b": "Safe landing",
+    "caption": "Leave room to pause after the chase and before the next obstacle.",
+    "dim": "3D",
+    "family": "Pacing & recovery",
+    "slug": "08-Breathing-room"
+  },
+  {
+    "id": "09",
+    "name": "Room density",
+    "d": "B",
+    "refs": [
+      3,
+      12
+    ],
+    "sym": "Too many objects compete for a single maneuver.",
+    "two": "Clear the extra tiles around the ladder exit.",
+    "three": "Spread props away from the junction where patrols cross.",
+    "test": "Count unintended collisions and missed exits with the same threats.",
+    "title": "Room density",
+    "a": "Crowded junction",
+    "b": "Open junction",
+    "caption": "Clear obstacles from the landing while keeping both turns.",
+    "dim": "3D",
+    "family": "Pacing & recovery",
+    "slug": "09-Room-density"
+  },
+  {
+    "id": "10",
+    "name": "Checkpoint placement",
+    "d": "B",
+    "refs": [
+      5,
+      3
+    ],
+    "sym": "Retrying a hard move repeats a solved section.",
+    "two": "Move the checkpoint beyond the introductory climb.",
+    "three": "Place a restart alcove after the elevator ride.",
+    "test": "Time failure to next meaningful attempt, including travel.",
+    "title": "Checkpoint placement",
+    "a": "Retry the climb",
+    "b": "Retry at the top",
+    "caption": "Move the checkpoint past the climb. Compare the repeated distance.",
+    "dim": "2D",
+    "family": "Pacing & recovery",
+    "slug": "10-Checkpoint-placement"
+  },
+  {
+    "id": "11",
+    "name": "Supply placement",
+    "d": "B",
+    "refs": [
+      3
+    ],
+    "sym": "A depleted player reaches supplies only after the next fight.",
+    "two": "Move the same health pickup before the spike run.",
+    "three": "Move the same supply box to the arena entrance.",
+    "test": "Compare resources on entry and waste at full capacity.",
+    "title": "Supply placement",
+    "a": "Supply after spikes",
+    "b": "Supply before spikes",
+    "caption": "Move the same supply to the approach where the player needs it.",
+    "dim": "3D",
+    "family": "Pacing & recovery",
+    "slug": "11-Supply-placement"
+  },
+  {
+    "id": "12",
+    "name": "Run-up length",
+    "d": "2",
+    "refs": [
+      9,
+      19
+    ],
+    "sym": "A jump works in isolation but fails after a turn.",
+    "two": "Extend the approach before the gap.",
+    "three": "Move the last bend farther from the launch lip.",
+    "test": "Compare speed at takeoff with the required entry speed.",
+    "title": "Run-up length",
+    "a": "Short runway",
+    "b": "Longer runway",
+    "caption": "Leave space to build speed before the same launch edge.",
+    "dim": "2D",
+    "family": "Traversal & platforms",
+    "slug": "12-Run-up-length"
+  },
+  {
+    "id": "13",
+    "name": "Jump margin",
+    "d": "B",
+    "refs": [
+      1,
+      2,
+      9
+    ],
+    "sym": "A mandatory crossing needs a perfect takeoff.",
+    "two": "Bring the far edge closer without widening the ledge.",
+    "three": "Shift the landing island toward the launch pad.",
+    "test": "Sweep launch positions at several speeds and report the successful interval.",
+    "title": "Jump margin",
+    "a": "Maximum reach",
+    "b": "Room for error",
+    "caption": "Move the island closer without changing its width or the jump.",
+    "dim": "3D",
+    "family": "Traversal & platforms",
+    "slug": "13-Jump-margin"
+  },
+  {
+    "id": "14",
+    "name": "Landing space",
+    "d": "B",
+    "refs": [
+      19,
+      12
+    ],
+    "sym": "Players clear the gap and overshoot the far edge.",
+    "two": "Extend the far end of the landing, keeping the near edge fixed.",
+    "three": "Deepen the landing beyond the same front rim.",
+    "test": "Count falls after a successful first contact.",
+    "title": "Landing space",
+    "a": "Short landing",
+    "b": "Long landing",
+    "caption": "Extend the far end while keeping first contact in the same place.",
+    "dim": "2D",
+    "family": "Traversal & platforms",
+    "slug": "14-Landing-space"
+  },
+  {
+    "id": "15",
+    "name": "Headroom",
+    "d": "2",
+    "refs": [
+      2,
+      12
+    ],
+    "sym": "Correct jumps hit the ceiling.",
+    "two": "Raise the lintel above the normal jump arc.",
+    "three": "Cut a recess above the ascent under a bridge.",
+    "test": "Replay the same inputs and count unwanted overhead contacts.",
+    "title": "Headroom",
+    "a": "Low lintel",
+    "b": "Clear arc",
+    "caption": "Raise the ceiling where the existing jump passes underneath.",
+    "dim": "2D",
+    "family": "Traversal & platforms",
+    "slug": "15-Headroom"
+  },
+  {
+    "id": "16",
+    "name": "Platform silhouette",
+    "d": "2",
+    "refs": [
+      1,
+      13
+    ],
+    "sym": "Walkable surfaces look like scenery.",
+    "two": "Deepen the visible face under solid platforms.",
+    "three": "Give walkable ledges a continuous rim against the cliff.",
+    "test": "Ask which surfaces are solid before the first jump.",
+    "title": "Platform silhouette",
+    "a": "Thin ledges",
+    "b": "Solid faces",
+    "caption": "Give the same supporting edges more visual weight.",
+    "dim": "2D",
+    "family": "Traversal & platforms",
+    "slug": "16-Platform-silhouette"
+  },
+  {
+    "id": "17",
+    "name": "Takeoff marker",
+    "d": "2",
+    "refs": [
+      5
+    ],
+    "sym": "Players start a feasible jump at the wrong spot.",
+    "two": "Place a floor seam at the useful takeoff point.",
+    "three": "Align a paving change with the launch edge.",
+    "test": "Compare takeoff positions with the measured launch interval.",
+    "title": "Takeoff marker",
+    "a": "Unmarked edge",
+    "b": "Launch stripe",
+    "caption": "Mark the useful takeoff point. Keep the trajectory identical.",
+    "dim": "2D",
+    "family": "Traversal & platforms",
+    "slug": "17-Takeoff-marker"
+  },
+  {
+    "id": "18",
+    "name": "Safe drop cue",
+    "d": "2",
+    "refs": [
+      3
+    ],
+    "sym": "A safe descent looks like a lethal pit.",
+    "two": "Place a gem below the lip of the safe shaft.",
+    "three": "Expose an existing landing marker through the opening.",
+    "test": "Track correct safe-drop choices and false positives at dangerous pits.",
+    "title": "Safe drop cue",
+    "a": "Empty shafts",
+    "b": "Marked safe fall",
+    "caption": "Use the crystal to distinguish a safe drop from an empty shaft.",
+    "dim": "2D",
+    "family": "Traversal & platforms",
+    "slug": "18-Safe-drop-cue"
+  },
+  {
+    "id": "19",
+    "name": "Platform path cue",
+    "d": "2",
+    "refs": [
+      13
+    ],
+    "sym": "The moving platform’s destination is unclear.",
+    "two": "Add a background rail joining its endpoints.",
+    "three": "Show a fixed guide cable from the lift to its dock.",
+    "test": "Ask players to point to the destination before the first cycle.",
+    "title": "Platform path cue",
+    "a": "Hidden endpoints",
+    "b": "Visible rail",
+    "caption": "Show the full travel path before the first boarding decision.",
+    "dim": "2D",
+    "family": "Traversal & platforms",
+    "slug": "19-Platform-path-cue"
+  },
+  {
+    "id": "20",
+    "name": "Cycle synchronization",
+    "d": "2",
+    "refs": [
+      1,
+      13
+    ],
+    "sym": "A clean run still misses every transfer.",
+    "two": "Offset the second platform’s starting phase.",
+    "three": "Align the next shuttle’s arrival with the lift exit.",
+    "test": "Compare forced waiting for fast, slow and late arrivals.",
+    "title": "Cycle synchronization",
+    "a": "Missed transfer",
+    "b": "Aligned transfer",
+    "caption": "Shift only the second platform's phase. Compare forced waiting.",
+    "dim": "2D",
+    "family": "Traversal & platforms",
+    "slug": "20-Cycle-synchronization"
+  },
+  {
+    "id": "21",
+    "name": "Recovery ledge",
+    "d": "2",
+    "refs": [
+      6,
+      9,
+      19
+    ],
+    "sym": "A small miss resets the whole route.",
+    "two": "Add a lower shelf with a climb back to the approach.",
+    "three": "Place a return terrace beneath the traversal line.",
+    "test": "Test short misses and deliberate drops for recovery and unintended skips.",
+    "title": "Recovery ledge",
+    "a": "Full reset",
+    "b": "Catch shelf",
+    "caption": "A missed crossing lands on a lower return path.",
+    "dim": "2D",
+    "family": "Traversal & platforms",
+    "slug": "21-Recovery-ledge"
+  },
+  {
+    "id": "22",
+    "name": "Route hierarchy",
+    "d": "B",
+    "refs": [
+      1,
+      20
+    ],
+    "sym": "A side room looks like the only way forward.",
+    "two": "Continue the main path in the established direction.",
+    "three": "Keep the main avenue continuous across a fork.",
+    "test": "Ask which path advances the level before recording the actual choice.",
+    "title": "Route hierarchy",
+    "a": "Ambiguous fork",
+    "b": "Continuous avenue",
+    "caption": "Let the main approach continue visibly through the junction.",
+    "dim": "3D",
+    "family": "Route guidance",
+    "slug": "22-Route-hierarchy"
+  },
+  {
+    "id": "23",
+    "name": "Breadcrumb trail",
+    "d": "2",
+    "refs": [
+      3,
+      6
+    ],
+    "sym": "Players lose a route between successive decisions.",
+    "two": "Space a few gems along the intended jump sequence.",
+    "three": "Continue scattered footprints beyond each bend.",
+    "test": "Count wrong turns after the last marker and test a sparser trail.",
+    "title": "Breadcrumb trail",
+    "a": "No trail",
+    "b": "Crystal trail",
+    "caption": "Use a few pickups to show where the jump sequence turns upward.",
+    "dim": "2D",
+    "family": "Route guidance",
+    "slug": "23-Breadcrumb-trail"
+  },
+  {
+    "id": "24",
+    "name": "Consistent signs",
+    "d": "B",
+    "refs": [
+      20
+    ],
+    "sym": "Equivalent destinations have unrelated markings.",
+    "two": "Reuse one exit motif above every working door.",
+    "three": "Repeat the same symbol at stair entrances across floors.",
+    "test": "Check whether a player recognizes a new instance with color removed.",
+    "title": "Consistent signs",
+    "a": "Mixed signs",
+    "b": "Shared motif",
+    "caption": "Repeat the same exit mark after the player has learned it.",
+    "dim": "3D",
+    "family": "Route guidance",
+    "slug": "24-Consistent-signs"
+  },
+  {
+    "id": "25",
+    "name": "Light and contrast",
+    "d": "B",
+    "refs": [
+      13,
+      30
+    ],
+    "sym": "Important geometry blends into the background.",
+    "two": "Place the landing rim against a quieter backdrop.",
+    "three": "Put a pool of light on the actionable doorway.",
+    "test": "Test recognition from the actual approach in grayscale as well as color.",
+    "title": "Light and contrast",
+    "a": "Blended edge",
+    "b": "Lit opening",
+    "caption": "Give the active doorway contrast against its surroundings.",
+    "dim": "3D",
+    "family": "Route guidance",
+    "slug": "25-Light-and-contrast"
+  },
+  {
+    "id": "26",
+    "name": "Broken symmetry",
+    "d": "2",
+    "refs": [
+      1,
+      2,
+      26
+    ],
+    "sym": "Repeated bays hide a functional difference.",
+    "two": "Break one arch in a regular row to mark the working exit.",
+    "three": "Vary the silhouette of the accessible tower in a paired courtyard.",
+    "test": "Time recognition of the exception and check for false choices.",
+    "title": "Broken symmetry",
+    "a": "Identical arches",
+    "b": "One exception",
+    "caption": "Break one repeated silhouette to expose the working exit.",
+    "dim": "2D",
+    "family": "Route guidance",
+    "slug": "26-Broken-symmetry"
+  },
+  {
+    "id": "27",
+    "name": "Motion cue",
+    "d": "3",
+    "refs": [
+      23,
+      20
+    ],
+    "sym": "The next route is present but rarely noticed.",
+    "two": "Route an existing background cart toward the exit.",
+    "three": "Place an existing moving crane beside the next gate.",
+    "test": "Compare first looks or approaches with the moving cue relocated.",
+    "title": "Motion cue",
+    "a": "Motion off route",
+    "b": "Motion at exit",
+    "caption": "Move the same passing cart beside the route that needs attention.",
+    "dim": "3D",
+    "family": "Route guidance",
+    "slug": "27-Motion-cue"
+  },
+  {
+    "id": "28",
+    "name": "Skill shortcut",
+    "d": "2",
+    "refs": [
+      3,
+      13,
+      18
+    ],
+    "sym": "Practiced players must repeat an easy stretch.",
+    "two": "Line up a precision jump that skips a ladder.",
+    "three": "Expose a narrow rooftop crossing above the longer street.",
+    "test": "Measure time saved on success and verify the normal route remains viable.",
+    "title": "Skill shortcut",
+    "a": "Full climb",
+    "b": "Precision bypass",
+    "caption": "Offer a faster crossing while leaving the lower route intact.",
+    "dim": "2D",
+    "family": "Choice & exploration",
+    "slug": "28-Skill-shortcut"
+  },
+  {
+    "id": "29",
+    "name": "Optional challenge",
+    "d": "B",
+    "refs": [
+      3,
+      4
+    ],
+    "sym": "A high-risk maneuver blocks ordinary progress.",
+    "two": "Move a crystal off the safe line, above a hazard.",
+    "three": "Put the same reward on a risky side balcony.",
+    "test": "Check that a direct clear is possible and log voluntary attempts.",
+    "title": "Optional challenge",
+    "a": "Forced risk",
+    "b": "Optional crystal",
+    "caption": "Let players choose whether to leave the ordinary line for the crystal.",
+    "dim": "2D",
+    "family": "Choice & exploration",
+    "slug": "29-Optional-challenge"
+  },
+  {
+    "id": "30",
+    "name": "Secret clue",
+    "d": "2",
+    "refs": [
+      3,
+      27
+    ],
+    "sym": "The secret is found only by testing every wall.",
+    "two": "Let one gem peek beyond a breakable seam.",
+    "three": "Reveal the back of a hidden room through a narrow crack.",
+    "test": "Count discoveries and fruitless inspections away from the clue.",
+    "title": "Secret clue",
+    "a": "Blank wall",
+    "b": "Visible clue",
+    "caption": "Expose a sliver of treasure at the breakable seam.",
+    "dim": "2D",
+    "family": "Choice & exploration",
+    "slug": "30-Secret-clue"
+  },
+  {
+    "id": "31",
+    "name": "Progression gate",
+    "d": "B",
+    "refs": [
+      7,
+      24
+    ],
+    "sym": "The required item or ability is trapped behind its own gate.",
+    "two": "Place an existing dash refill on the near side of the crossing.",
+    "three": "Position the key on a route accessible before the locked bridge.",
+    "test": "Trace reachable rooms with each inventory state, including return trips.",
+    "title": "Progression gate",
+    "a": "Key behind gate",
+    "b": "Key before gate",
+    "caption": "Check reachability in the locked state before testing the return.",
+    "dim": "2D",
+    "family": "Choice & exploration",
+    "slug": "31-Progression-gate"
+  },
+  {
+    "id": "32",
+    "name": "One-way commitment",
+    "d": "B",
+    "refs": [
+      31,
+      1
+    ],
+    "sym": "Players abandon an unfinished area by accident.",
+    "two": "Show the irreversible drop before the last side exit.",
+    "three": "Expose the height difference before stepping off a balcony.",
+    "test": "Ask whether retreat is possible and verify a way forward after the drop.",
+    "title": "One-way commitment",
+    "a": "Concealed descent",
+    "b": "Visible drop",
+    "caption": "Show the depth before the last point where players can turn back.",
+    "dim": "2D",
+    "family": "Choice & exploration",
+    "slug": "32-One-way-commitment"
+  },
+  {
+    "id": "33",
+    "name": "Return loop",
+    "d": "B",
+    "refs": [
+      27,
+      3
+    ],
+    "sym": "A completed branch forces a long walk back.",
+    "two": "Open a ladder back to the original fork from the far side.",
+    "three": "Connect the district exit to the hub through a gate opened from within.",
+    "test": "Time the return and try entering the loop early from the hub.",
+    "title": "Return loop",
+    "a": "Trace steps back",
+    "b": "Return link",
+    "caption": "Connect the far side to the hub after the objective is reached.",
+    "dim": "3D",
+    "family": "Choice & exploration",
+    "slug": "33-Return-loop"
+  },
+  {
+    "id": "34",
+    "name": "Split-level routes",
+    "d": "3",
+    "refs": [
+      32,
+      3
+    ],
+    "sym": "Two paths offer the same view and exposure.",
+    "two": "Stack a fast upper catwalk over a sheltered tunnel.",
+    "three": "Run a balcony along a courtyard with visible transfer points.",
+    "test": "Compare what each route exposes and where players switch between them.",
+    "title": "Split-level routes",
+    "a": "Same elevation",
+    "b": "Upper catwalk",
+    "caption": "Separate the routes by height and reveal their transfer point.",
+    "dim": "3D",
+    "family": "Choice & exploration",
+    "slug": "34-Split-level-routes"
+  },
+  {
+    "id": "35",
+    "name": "Alternate objective locations",
+    "d": "3",
+    "refs": [
+      16
+    ],
+    "sym": "Every replay follows the same search route.",
+    "two": "Author two reachable sockets for the same key in different branches.",
+    "three": "Give the target alternate sites with distinct approaches in the depot.",
+    "test": "Play each fixed placement and compare route changes and reachability.",
+    "title": "Alternate objective locations",
+    "a": "Near objective",
+    "b": "Far objective",
+    "caption": "Move the same objective between reachable branches. Compare approaches.",
+    "dim": "3D",
+    "family": "Choice & exploration",
+    "slug": "35-Alternate-objective-locations"
+  },
+  {
+    "id": "36",
+    "name": "Opening vista",
+    "d": "B",
+    "refs": [
+      1,
+      15
+    ],
+    "sym": "Players start moving without a sense of destination.",
+    "two": "Expose the summit beacon across the first valley.",
+    "three": "Start on a terrace overlooking the destination and its approach.",
+    "test": "Ask players to identify the long-term goal from spawn.",
+    "title": "Opening vista",
+    "a": "Blocked arrival",
+    "b": "Open arrival",
+    "caption": "Expose the destination across the valley from the starting terrace.",
+    "dim": "3D",
+    "family": "Views & elevation",
+    "slug": "36-Opening-vista"
+  },
+  {
+    "id": "37",
+    "name": "Recurring landmark",
+    "d": "3",
+    "refs": [
+      23,
+      20
+    ],
+    "sym": "A turn erases the player’s sense of direction.",
+    "two": "Expose the same distant tower between cave exits.",
+    "three": "Reopen views of the beacon at successive junctions.",
+    "test": "Ask players to point back toward the landmark after each turn.",
+    "title": "Recurring landmark",
+    "a": "Lost reference",
+    "b": "Beacon returns",
+    "caption": "Restore a view of the same landmark after each bend.",
+    "dim": "3D",
+    "family": "Views & elevation",
+    "slug": "37-Recurring-landmark"
+  },
+  {
+    "id": "38",
+    "name": "Framed opening",
+    "d": "3",
+    "refs": [
+      15,
+      26,
+      29
+    ],
+    "sym": "An exit competes with many equally visible objects.",
+    "two": "Frame the passage between two foreground pillars.",
+    "three": "Align an arch with the next gate from the approach.",
+    "test": "Measure exit recognition from several approach angles.",
+    "title": "Framed opening",
+    "a": "Competing pillars",
+    "b": "Framed exit",
+    "caption": "Use the opening to isolate the destination along the approach.",
+    "dim": "3D",
+    "family": "Views & elevation",
+    "slug": "38-Framed-opening"
+  },
+  {
+    "id": "39",
+    "name": "Directional lines",
+    "d": "3",
+    "refs": [
+      26,
+      29
+    ],
+    "sym": "A turn is easy to overlook on the way to a distant goal.",
+    "two": "In plan view, angle a row of paving stones toward a side opening.",
+    "three": "Turn a colonnade toward the detour at the fork.",
+    "test": "Compare first turns with the row aligned and neutral.",
+    "title": "Directional lines",
+    "a": "Straight supports",
+    "b": "Turned supports",
+    "caption": "Turn the supports into the side route before the junction.",
+    "dim": "3D",
+    "family": "Views & elevation",
+    "slug": "39-Directional-lines"
+  },
+  {
+    "id": "40",
+    "name": "Visible ascent",
+    "d": "3",
+    "refs": [
+      26,
+      31
+    ],
+    "sym": "The start of an uphill route hides around a corner.",
+    "two": "Expose the lower steps before the fork.",
+    "three": "Bring the foot of a ramp into view before the choice.",
+    "test": "Balance left and right placements and compare first turns.",
+    "title": "Visible ascent",
+    "a": "Hidden stair",
+    "b": "Visible stair",
+    "caption": "Move the first step into sight while keeping the upper destination.",
+    "dim": "3D",
+    "family": "Views & elevation",
+    "slug": "40-Visible-ascent"
+  },
+  {
+    "id": "41",
+    "name": "Controlled reveal",
+    "d": "3",
+    "refs": [
+      33,
+      23,
+      29
+    ],
+    "sym": "A destination appears only after the player has committed.",
+    "two": "Lower the wall hiding the next landing before a drop.",
+    "three": "Cut down a parapet so the statue appears before the junction.",
+    "test": "Record the first visible point relative to the last reversible step.",
+    "title": "Controlled reveal",
+    "a": "High wall",
+    "b": "Lower parapet",
+    "caption": "Reveal the marker before the last reversible decision.",
+    "dim": "3D",
+    "family": "Views & elevation",
+    "slug": "41-Controlled-reveal"
+  },
+  {
+    "id": "42",
+    "name": "Landing depth cues",
+    "d": "3",
+    "refs": [
+      28,
+      19
+    ],
+    "sym": "The target is visible but its distance is hard to judge.",
+    "two": "In plan view, mark the floor beneath a suspended pickup.",
+    "three": "Place a grid seam or visible base directly below a floating target.",
+    "test": "Compare short and long misses with the same jump and view.",
+    "title": "Landing depth cues",
+    "a": "Floating target",
+    "b": "Ground reference",
+    "caption": "Put the reference directly below the airborne crystal.",
+    "dim": "3D",
+    "family": "Views & elevation",
+    "slug": "42-Landing-depth-cues"
+  },
+  {
+    "id": "43",
+    "name": "Distinct floor levels",
+    "d": "3",
+    "refs": [
+      31
+    ],
+    "sym": "Small height changes obscure which floor connects where.",
+    "two": "Group staggered walkways into recognizable tiers.",
+    "three": "Consolidate minor steps into distinct connected floors.",
+    "test": "Ask players which exits share their floor and trace their route.",
+    "title": "Distinct floor levels",
+    "a": "Uneven steps",
+    "b": "Clear tiers",
+    "caption": "Group small height changes into two connected walking surfaces.",
+    "dim": "3D",
+    "family": "Views & elevation",
+    "slug": "43-Distinct-floor-levels"
+  },
+  {
+    "id": "44",
+    "name": "Folded route",
+    "d": "3",
+    "refs": [
+      14,
+      27
+    ],
+    "sym": "A long sequence hides how far the player has progressed.",
+    "two": "Fold a climb back above the starting bridge.",
+    "three": "Wrap the obstacle sequence around a central ravine.",
+    "test": "Check recognition of earlier areas and test unintended crossings.",
+    "title": "Folded route",
+    "a": "Long corridor",
+    "b": "Folded climb",
+    "caption": "Bring the last stretch back above a familiar section.",
+    "dim": "3D",
+    "family": "Views & elevation",
+    "slug": "44-Folded-route"
+  },
+  {
+    "id": "45",
+    "name": "First contact distance",
+    "d": "2",
+    "refs": [
+      12,
+      19
+    ],
+    "sym": "An enemy is already on top of the entry point.",
+    "two": "Move its starting tile farther from the room transition.",
+    "three": "Set the initial enemy position back from the doorway.",
+    "test": "Time the interval from entry to first possible contact with the same attack.",
+    "title": "First contact distance",
+    "a": "Threat at entry",
+    "b": "Reaction space",
+    "caption": "Change starting separation without changing the attack.",
+    "dim": "2D",
+    "family": "Encounter layout",
+    "slug": "45-First-contact-distance"
+  },
+  {
+    "id": "46",
+    "name": "Observation point",
+    "d": "3",
+    "refs": [
+      16,
+      15
+    ],
+    "sym": "The first safe look at a patrol comes too late.",
+    "two": "Add a sheltered ledge above the patrolled passage.",
+    "three": "Place a safe overlook before the outer fence.",
+    "test": "Ask players to identify a safe crossing before entering patrol range.",
+    "title": "Observation point",
+    "a": "Blind entry",
+    "b": "Survey ledge",
+    "caption": "Give the player a safe view of the patrol before entering.",
+    "dim": "3D",
+    "family": "Encounter layout",
+    "slug": "46-Observation-point"
+  },
+  {
+    "id": "47",
+    "name": "Layered perimeter",
+    "d": "3",
+    "refs": [
+      16
+    ],
+    "sym": "Players cannot tell how deeply they have entered danger.",
+    "two": "Separate the safe platform, watched passage and guarded vault.",
+    "three": "Place readable boundaries between the street, yard and inner room.",
+    "test": "Ask players to mark the last safe retreat point at each layer.",
+    "title": "Layered perimeter",
+    "a": "Unmarked zones",
+    "b": "Nested boundaries",
+    "caption": "Identify the last safe boundary before crossing into the watched area.",
+    "dim": "3D",
+    "family": "Encounter layout",
+    "slug": "47-Layered-perimeter"
+  },
+  {
+    "id": "48",
+    "name": "Choke point",
+    "d": "B",
+    "refs": [
+      32,
+      15
+    ],
+    "sym": "An entrance exposes the player to too many approaches.",
+    "two": "Funnel two lanes through a short bridge.",
+    "three": "Narrow one approach through a gate between plazas.",
+    "test": "Count simultaneous approach lanes and check for traffic jams.",
+    "title": "Choke point",
+    "a": "Wide approach",
+    "b": "Short bottleneck",
+    "caption": "Concentrate the available lanes at a single crossing.",
+    "dim": "3D",
+    "family": "Encounter layout",
+    "slug": "48-Choke-point"
+  },
+  {
+    "id": "49",
+    "name": "Arena circulation",
+    "d": "B",
+    "refs": [
+      32,
+      25
+    ],
+    "sym": "An encounter traps moving players in dead corners.",
+    "two": "Connect the ends of a two-tier arena with ramps.",
+    "three": "Open a path around a central pillar in a dead-end arena.",
+    "test": "Trace a continuous escape circuit and count forced reversals.",
+    "title": "Arena circulation",
+    "a": "Dead corner",
+    "b": "Continuous loop",
+    "caption": "Open one connection so the player can circle the central obstacle.",
+    "dim": "3D",
+    "family": "Encounter layout",
+    "slug": "49-Arena-circulation"
+  },
+  {
+    "id": "50",
+    "name": "Cover spacing",
+    "d": "3",
+    "refs": [
+      25,
+      32
+    ],
+    "sym": "Advancing from cover requires a single long exposure.",
+    "two": "In plan view, move one crate midway across an exposed corridor.",
+    "three": "Redistribute barriers along the advance to the objective.",
+    "test": "Measure the longest uninterrupted exposure during a crossing.",
+    "title": "Cover spacing",
+    "a": "Clustered shields",
+    "b": "Even cover",
+    "caption": "Reduce the longest exposed leg by moving one shield.",
+    "dim": "3D",
+    "family": "Encounter layout",
+    "slug": "50-Cover-spacing"
+  },
+  {
+    "id": "51",
+    "name": "Sightline break",
+    "d": "3",
+    "refs": [
+      29,
+      32
+    ],
+    "sym": "One position controls several approaches at once.",
+    "two": "Interrupt a long horizontal firing line with a wall.",
+    "three": "Offset a divider to block a distant firing lane.",
+    "test": "Map which objectives remain visible from the dominant position.",
+    "title": "Sightline break",
+    "a": "Clear firing line",
+    "b": "Offset divider",
+    "caption": "Block the long line of fire while keeping a route around it.",
+    "dim": "3D",
+    "family": "Encounter layout",
+    "slug": "51-Sightline-break"
+  },
+  {
+    "id": "52",
+    "name": "Destructible terrain",
+    "d": "2",
+    "refs": [
+      3
+    ],
+    "sym": "Players cannot choose when to expose themselves to a threat.",
+    "two": "Place a breakable block separating an enemy from a pickup.",
+    "three": "Place a destructible barrier between two existing lanes.",
+    "test": "Compare the accessible routes before and after destruction.",
+    "title": "Destructible terrain",
+    "a": "Open lane",
+    "b": "Breakable screen",
+    "caption": "Let the player choose when the lane opens.",
+    "dim": "2D",
+    "family": "Encounter layout",
+    "slug": "52-Destructible-terrain"
+  },
+  {
+    "id": "53",
+    "name": "Flanking route",
+    "d": "3",
+    "refs": [
+      32,
+      25
+    ],
+    "sym": "An alternate path returns to the same frontal attack.",
+    "two": "Run a tunnel behind the guarded platform.",
+    "three": "Connect a side alley to the rear of the defended area.",
+    "test": "Compare arrival angles and the cost of the detour.",
+    "title": "Flanking route",
+    "a": "Frontal approach",
+    "b": "Side entrance",
+    "caption": "Connect the side path behind the defended position.",
+    "dim": "3D",
+    "family": "Encounter layout",
+    "slug": "53-Flanking-route"
+  },
+  {
+    "id": "54",
+    "name": "Contested high ground",
+    "d": "3",
+    "refs": [
+      32,
+      31
+    ],
+    "sym": "An elevated firing position dominates with no way to challenge it.",
+    "two": "Add a second climb to the upper ledge from the far side.",
+    "three": "Provide a second approach to a rooftop firing position.",
+    "test": "Check whether the defender can cover every access point at once.",
+    "title": "Contested high ground",
+    "a": "Single ascent",
+    "b": "Second ascent",
+    "caption": "Add a second way to challenge the raised position.",
+    "dim": "3D",
+    "family": "Encounter layout",
+    "slug": "54-Contested-high-ground"
+  },
+  {
+    "id": "55",
+    "name": "Defensible position",
+    "d": "3",
+    "refs": [
+      32
+    ],
+    "sym": "A hold objective is exposed on every side.",
+    "two": "Give the control pad a back wall and two entrances.",
+    "three": "Recess the objective inside a shelter with limited entries.",
+    "test": "Count avenues to defend and verify opponents can still enter.",
+    "title": "Defensible position",
+    "a": "Exposed pad",
+    "b": "Sheltered pad",
+    "caption": "Protect the back of the objective and retain two approaches.",
+    "dim": "3D",
+    "family": "Encounter layout",
+    "slug": "55-Defensible-position"
+  }
+]

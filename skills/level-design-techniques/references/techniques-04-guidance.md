@@ -1,0 +1,15 @@
+# 22–27 · Route guidance
+
+Which route does the player notice and why?
+
+| ID and technique | Symptom | 2D change | 3D change | Check | Sources |
+| --- | --- | --- | --- | --- | --- |
+| **22 · Route hierarchy** (Paired) | A side room looks like the only way forward. | Continue the main path in the established direction. | Keep the main avenue continuous across a fork. | Ask which path advances the level before recording the actual choice. | [01](https://www.yachtclubgames.com/blog/specter-of-torment-level-design-deep-dive-5-of-5/) · [20](https://book.leveldesignbook.com/process/blockout/wayfinding) |
+| **23 · Breadcrumb trail** (2D first) | Players lose a route between successive decisions. | Space a few gems along the intended jump sequence. | Continue scattered footprints beyond each bend. | Count wrong turns after the last marker and test a sparser trail. | [03](https://www.yachtclubgames.com/blog/specter-of-torment-level-design-deep-dive-3-5/) · [06](https://akhalifa.com/documents/level-design-patterns.pdf#page=1) |
+| **24 · Consistent signs** (Paired) | Equivalent destinations have unrelated markings. | Reuse one exit motif above every working door. | Repeat the same symbol at stair entrances across floors. | Check whether a player recognizes a new instance with color removed. | [20](https://book.leveldesignbook.com/process/blockout/wayfinding) |
+| **25 · Light and contrast** (Paired) | Important geometry blends into the background. | Place the landing rim against a quieter backdrop. | Put a pool of light on the actionable doorway. | Test recognition from the actual approach in grayscale as well as color. | [13](https://www.yachtclubgames.com/blog/specter-of-torment-level-design-deep-dive-4-5/) · [30](https://gdcvault.com/play/1025529/Level-Design-Workshop-Invisible-Intuition) |
+| **26 · Broken symmetry** (2D first) | Repeated bays hide a functional difference. | Break one arch in a regular row to mark the working exit. | Vary the silhouette of the accessible tower in a paired courtyard. | Time recognition of the exception and check for false choices. | [01](https://www.yachtclubgames.com/blog/specter-of-torment-level-design-deep-dive-5-of-5/) · [02](https://developer.amazon.com/apps-and-games/blogs/2017/12/platforming-level-design-tips) · [26](https://www.fdg2014.org/papers/fdg2014_paper_35.pdf#page=1) |
+| **27 · Motion cue** (3D first) | The next route is present but rarely noticed. | Route an existing background cart toward the exit. | Place an existing moving crane beside the next gate. | Compare first looks or approaches with the moving cue relocated. | [23](https://www.simon-ia.com/timebreacher) · [20](https://book.leveldesignbook.com/process/blockout/wayfinding) |
+
+
+Apply only the entries relevant to the observed symptom. Preserve the listed study priority; it selects presentation order, not applicability. The checks are proposed tests, not published outcomes. Read [ownership](ownership.md) before changing a neighboring system and [source notes](sources.md) for provenance.

@@ -1,0 +1,7 @@
+# Retain byte-exact source snapshots and reproducible offline packages on every OS.
+* -text
+*.blend binary
+*.gif binary
+*.png binary
+*.mp4 binary
+*.zip binary

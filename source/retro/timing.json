@@ -1,0 +1,140 @@
+[
+  {
+    "direct": {
+      "size": 505,
+      "both": 176,
+      "onlyB": 0,
+      "onlyC": 0,
+      "neither": 329
+    },
+    "ridge": {
+      "size": 757,
+      "clear": 397,
+      "high": 397,
+      "cache": 0,
+      "spike": 89
+    },
+    "cache": {
+      "size": 1061,
+      "clear": 641,
+      "high": 641,
+      "cache": 641,
+      "spike": 154
+    },
+    "rhythm": [
+      {
+        "radius": 1,
+        "count": 256,
+        "B": 18,
+        "C": 18,
+        "onlyC": 0,
+        "ridge": 14,
+        "cache": 10,
+        "highClear": 14,
+        "cacheClear": 10
+      },
+      {
+        "radius": 2,
+        "count": 256,
+        "B": 5,
+        "C": 5,
+        "onlyC": 0,
+        "ridge": 4,
+        "cache": 3,
+        "highClear": 4,
+        "cacheClear": 3
+      },
+      {
+        "radius": 3,
+        "count": 256,
+        "B": 3,
+        "C": 3,
+        "onlyC": 0,
+        "ridge": 0,
+        "cache": 1,
+        "highClear": 0,
+        "cacheClear": 1
+      },
+      {
+        "radius": 4,
+        "count": 256,
+        "B": 5,
+        "C": 5,
+        "onlyC": 0,
+        "ridge": 0,
+        "cache": 0,
+        "highClear": 0,
+        "cacheClear": 0
+      }
+    ]
+  },
+  {
+    "direct": {
+      "size": 541,
+      "both": 229,
+      "onlyB": 0,
+      "onlyC": 0,
+      "neither": 312
+    },
+    "ridge": {
+      "size": 742,
+      "clear": 407,
+      "high": 407,
+      "cache": 0,
+      "spike": 72
+    },
+    "cache": {
+      "size": 910,
+      "clear": 580,
+      "high": 580,
+      "cache": 565,
+      "spike": 71
+    },
+    "rhythm": [
+      {
+        "radius": 1,
+        "count": 256,
+        "B": 32,
+        "C": 32,
+        "onlyC": 0,
+        "ridge": 23,
+        "cache": 15,
+        "highClear": 23,
+        "cacheClear": 15
+      },
+      {
+        "radius": 2,
+        "count": 256,
+        "B": 11,
+        "C": 11,
+        "onlyC": 0,
+        "ridge": 5,
+        "cache": 2,
+        "highClear": 5,
+        "cacheClear": 3
+      },
+      {
+        "radius": 3,
+        "count": 256,
+        "B": 3,
+        "C": 3,
+        "onlyC": 0,
+        "ridge": 2,
+        "cache": 0,
+        "highClear": 3,
+        "cacheClear": 0
+      },
+      {
+        "radius": 4,
+        "count": 256,
+        "B": 0,
+        "C": 0,
+        "onlyC": 0,
+        "ridge": 1,
+        "cache": 0,
+        "highClear": 2,
+        "cacheClear": 0
+      }
+    ]
+  }
+]

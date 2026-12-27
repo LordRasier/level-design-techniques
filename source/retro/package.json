@@ -1,0 +1,19 @@
+{
+  "name": "pixel-hop-layout-study",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node redesign.cjs && node explore.cjs && node climb.cjs && node build.cjs",
+    "test": "node check.cjs && node check-routes.cjs && node check-rewards.cjs && node timing.cjs && node browser.cjs",
+    "measure": "node experiment.cjs && node timing.cjs",
+    "routes": "node solve.cjs A && node solve.cjs B && node climb.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.7",
+    "playwright": "1.59.1"
+  }
+}

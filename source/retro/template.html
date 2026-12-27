@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pixel Hop Twins · A / B / C</title>
+<style>
+:root{color-scheme:dark;--page:#0a171e;--panel:#112730;--ink:#f3f6ed;--line:#2c4853;--sub:#abc2ca;--k:#d2f945;--a:#ffc360;--b:#cafa46;--shade:#1b3641;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:15px/1.48 "Segoe UI",system-ui,sans-serif}button,a{color:inherit;font:inherit}button{cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:9px;font-size:14px;font-weight:650;line-height:1.25;background:var(--shade);border:1px solid #365563;border-radius:8px;padding:11px 14px;transition:border-color .12s,background-color .12s}button:focus-visible,a:focus-visible{outline:2px solid var(--k);outline-offset:3px}button:not(:disabled):hover{border-color:#a6c4c4}button:disabled{cursor:default;opacity:.53}button svg{width:17px;height:17px;flex-shrink:0;stroke:currentColor;stroke-width:1.9;fill:none;stroke-linecap:round;stroke-linejoin:round}a{text-underline-offset:4px}a:hover{color:var(--k)}
+.frame{width:min(94%,1240px);margin:auto}header{border-bottom:1px solid var(--line);background:#0e212a}
+.row,.brand,.top,.tools,.title,.levelnav,.status,.transport,.intro,.footer,.tags,.line,.label,.links{display:flex;align-items:center;gap:12px}
+.top,.title,.status,.footer,.intro,.line,.label{justify-content:space-between}
+.top{min-height:68px}.brand{font-weight:900;font-size:17px;letter-spacing:.035em;gap:10px}.brand span{color:var(--k)}.brand i{width:29px;height:22px;transform:skew(-24deg);display:block;background:repeating-linear-gradient(90deg,var(--k) 0 6px,transparent 6px 10px);margin:0 1px 0 5px}
+.mono,.label,#current,.counter,small,kbd,.tag{font:700 12px/1.35 var(--mono);letter-spacing:.055em;text-transform:uppercase}
+.brand small{color:#91acb5;margin-left:6px;border-left:1px solid #41616d;padding:3px 0 3px 16px}
+.tools button{padding:8px 10px;background:transparent;color:#ccdee1;font-size:13px}
+.title{margin:24px 0 20px;gap:15px;flex-wrap:wrap}h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,2.5vw,37px);letter-spacing:-.05em;line-height:1.05;font-weight:780}h2{font-size:20px;letter-spacing:-.04em}h3{font-size:17px;letter-spacing:-.02em}
+.levelnav{background:#0f242c;padding:4px;border:1px solid var(--line);border-radius:10px;gap:4px}.levelnav button{padding:10px 16px;background:transparent;border:1px solid transparent;color:var(--sub);white-space:nowrap}.levelnav button span{font:700 12px var(--mono);color:#86a7af}.levelnav button[aria-pressed=true]{background:#233f4a;color:var(--ink);border-color:#3f5c67}.levelnav button[aria-pressed=true] span{color:var(--k)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 329px;gap:20px;align-items:stretch}
+.panel{border-radius:15px;border:1px solid var(--line);background:var(--panel);overflow:hidden;min-width:0}
+#stage{display:flex;flex-direction:column;justify-content:center;background:#10242c}
+.screen{position:relative;overflow:hidden;background:#1a1a3d;isolation:isolate}
+canvas{display:block;width:100%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges}
+#gameCanvas{aspect-ratio:8/5;outline:none;touch-action:none}
+#stage:fullscreen{background:#060911;border:none;border-radius:0}#stage:fullscreen .screen{width:min(100vw,calc((100vh - 74px)*1.6));margin:auto}#stage:fullscreen .status{width:min(100vw,calc((100vh - 74px)*1.6));margin:0 auto}
+#ready{position:absolute;left:50%;top:22%;transform:translateX(-50%);min-width:max-content;font-size:clamp(11px,1.18vw,16px);padding:.68em 1.1em;background:#0c1432eb;border:1px solid #747fcc;color:#e0e5ff;border-radius:8px;font-weight:650;box-shadow:0 3px 0 #080d26a1;pointer-events:none}#ready b{color:white}#ready:before{content:'';display:inline-block;vertical-align:middle;border-left:8px solid var(--k);border-block:5px solid transparent;margin-right:10px}
+.status{padding:12px 16px;min-height:59px;gap:8px}.transport{gap:7px}.transport button{padding:7px 10px;font-size:13px}#current{color:var(--a)}#current[data-side=B]{color:var(--b)}#clock{font:600 13px var(--mono);color:var(--sub)}
+#stage:fullscreen .touch{position:absolute;bottom:78px;background:transparent}
+aside{padding:20px;display:flex;flex-direction:column;gap:15px}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
+.choice button{background:#0d2028;gap:10px;justify-content:flex-start;padding:11px 12px;border-color:#3a535e}
+.choice button b,.chip{border-radius:5px;display:inline-grid;place-items:center;background:var(--accent);color:#0e1e20;width:25px;height:25px;font:bold 16px var(--mono)}
+[data-side=A]{--accent:var(--a)}[data-side=B]{--accent:var(--b)}
+.choice [aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,#0d2028)}
+aside p,.note,.diag p{font-size:14px;color:var(--sub)}
+.explain{margin-top:10px;line-height:1.45}
+.group{border-top:1px solid var(--line);padding-top:16px}
+.label{color:#b2cbd0}.label small{color:#87a7af;font-weight:400}
+.runs{display:grid;gap:13px;margin:12px 0 0}.meter{background:#071b23;height:6px;border-radius:10px;margin-top:7px;overflow:hidden}.meter i{display:block;width:0;height:100%;background:var(--accent);transition:width .2s}.line{font-size:13px;gap:8px}.line strong{font:700 13px var(--mono);color:var(--accent)}.line .num{color:var(--sub);margin-right:auto}.line b{font:700 14px var(--mono)}
+.replay{margin-top:auto;display:grid;gap:9px}.replay button{width:100%;min-height:43px}#watch{background:var(--k);border-color:var(--k);color:#102117}#watch:hover{background:#defd74}
+#reply{min-height:38px;color:var(--sub);line-height:1.42;font-size:13px}.details{background:none;border:0;justify-content:space-between;width:100%;padding:0;color:var(--ink)}.details span{font-size:22px;line-height:1;color:var(--k)}#details[aria-expanded=true] span{transform:rotate(45deg)}
+.tags{flex-wrap:wrap;justify-content:flex-start;gap:12px 22px;color:var(--sub);font-size:13px;margin:16px 0 24px}.tags span{white-space:nowrap}kbd{display:inline-block;border:1px solid #3b5865;background:#16313b;border-bottom-width:2px;padding:3px 6px;color:var(--ink);border-radius:5px;text-align:center;font-size:11px}
+.diag{padding:21px 24px;margin:0 0 24px}.diag h2{margin-bottom:5px}.diag .maprow{display:grid;grid-template-columns:25px minmax(0,1fr);align-items:center;gap:16px;margin:15px 0}.plots{background:#171939;border-radius:8px;overflow:hidden}.diag canvas{aspect-ratio:5;image-rendering:auto}.diag .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px}.pair h3{margin-bottom:6px}.diag details{margin:17px 0 0;color:var(--sub);font-size:13px}.diag summary{cursor:pointer;color:var(--ink);font-weight:650;margin-bottom:8px}.diag p+p{margin-top:8px}.footer{border-top:1px solid var(--line);font-size:12px;color:#97b3bc;padding:17px 0 24px;gap:12px;flex-wrap:wrap}
+.touch{display:none;gap:12px;padding:10px;touch-action:none;user-select:none;width:100%}.touch button{touch-action:none;min-height:48px;min-width:62px}.touch button:last-child{margin-left:auto;width:40%;background:var(--k);color:#12222b}.touch .held{filter:brightness(1.32)}
+[hidden]{display:none!important}
+@media(max-width:1130px){.layout{grid-template-columns:minmax(0,1fr) 300px;gap:14px}aside{padding:16px;gap:13px}.choice button{gap:7px;padding:10px 8px}.frame{width:96%}.status{padding:10px}.transport button{padding:7px 9px}.title{margin:19px 0 16px}.group{padding-top:12px}#reply{min-height:0}}
+@media(max-width:960px){.frame{width:min(94%,800px)}.layout{display:flex;flex-direction:column}aside{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px}.group{border-top:0;padding-top:0}.replay{margin:0}.switcher{grid-row:1}.more{align-self:center}.title{margin-top:18px}.levelnav button{padding:10px}.brand small{display:none}}
+@media(max-width:680px){.top{min-height:58px}.brand{font-size:14px;gap:5px}.brand i{height:19px;width:23px;background:repeating-linear-gradient(90deg,var(--k) 0 5px,transparent 5px 8px)}button{font-size:13px}.levelnav{width:100%}.levelnav button{flex:1;font-size:12px;padding:9px 3px;gap:5px}.title{gap:13px;margin:16px 0 12px}aside,.diag .pair{grid-template-columns:1fr}.tools button{font-size:12px;padding:7px}.transport button{font-size:12px;gap:5px;padding:7px}.transport svg{width:14px}#clock{display:none}#current{font-size:11px}.status{min-height:50px}.tags{gap:9px;margin-top:12px}.group{border-top:1px solid var(--line);padding-top:12px}.diag{padding:15px}.diag .maprow{grid-template-columns:18px minmax(0,1fr);gap:7px}.chip{width:18px;height:20px;font-size:13px}.touch{display:flex}.footer{font-size:11px}.tools{gap:6px}.tooltext{display:none}.layout{gap:11px}}
+@media(pointer:coarse){.touch{display:flex}}
+:root{--c:#71e4ff} [data-side=C]{--accent:var(--c)}
+#current[data-side=C],#secret{color:var(--c)}
+aside{padding:17px;gap:13px}
+.choice{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+.choice button{flex-direction:column;align-items:center;gap:5px;padding:9px 2px;font-size:13px}
+.choice button b{height:22px;width:22px;font-size:14px}
+.runs{gap:9px;margin-top:10px}.group{padding-top:12px}
+#secret{display:flex;align-items:center;justify-content:space-between;border:1px solid #285869;background:#102c38;font:700 12px/1.4 var(--mono);padding:8px 10px;border-radius:7px;margin-top:12px}
+#secret:before{content:'◆   C  /  SECRET';letter-spacing:.04em;white-space:pre}
+#secret.found{background:#233929;color:#cbff78;border-color:#456836}
+#layoutHint{min-height:40px;line-height:1.4;font-size:13px}
+.action{display:flex;gap:7px;align-items:stretch}
+.action button{flex:1;min-height:39px;padding:8px;white-space:nowrap;font-size:13px}
+select{appearance:auto;border-radius:8px;font:600 13px "Segoe UI",sans-serif;padding:6px 9px;background:#0b202b;color:var(--ink);border:1px solid #406170;cursor:pointer}
+select:focus-visible{outline:2px solid var(--k);outline-offset:3px}
+select:disabled{opacity:.55}#path{width:45%}#target{width:33%}
+#watch{background:var(--accent,var(--k));border-color:transparent}#watch:hover{filter:brightness(1.1)}
+.diag #mapC{aspect-ratio:2.5}.diag h3{color:var(--c)}
+#runsTab{align-self:stretch}.line b{font-size:13px}
+@media (min-width:961px){#stage{align-self:start}.replay{gap:8px}#reply{min-height:36px}}
+@media (min-width:961px) and (max-width:1160px){aside{gap:10px;padding:13px}#layoutHint{min-height:0}.choice button{flex-direction:row;padding:9px 2px;justify-content:center;font-size:11px}.choice button b{height:18px;width:18px;font-size:12px}.group{padding-top:9px}.label{font-size:11px}.runs{gap:7px}.meter{margin-top:4px}#secret{margin-top:8px;padding:6px 9px}.replay button,select{font-size:12px}}
+@media(max-width:960px){.more{align-self:start}.action{min-height:41px}#layoutHint{min-height:0}}
+@media(max-width:680px){.choice button{flex-direction:row;justify-content:center;font-size:12px}#stage:fullscreen .touch{bottom:59px}.switcher{grid-row:1}.replay{grid-row:2}.more{grid-row:4}.brand small{display:none}.choice button b{width:19px;height:19px}.explain{font-size:13px}aside{gap:12px;padding:14px}}
+</style></head>
+<body>
+<header><div class="frame top"><div class="brand"><i aria-hidden="true"></i><div>LEVEL <span>DESIGN</span></div><small>Playtest 02</small></div>
+<div class="tools"><button id="audio" aria-label="Toggle sound" title="Sound (M)"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></svg><span>Sound on</span></button>
+<button id="full" title="Fullscreen" aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m11-5v5h-5"/></svg><span class="tooltext">Fullscreen</span></button></div></div></header>
+<main class="frame"><div class="title"><h1>Pixel Hop Twins</h1>
+<nav class="levelnav" aria-label="Select level"><button id="level1" aria-pressed="true"><span>01</span>Crystal Caverns</button><button id="level2" aria-pressed="false"><span>02</span>Skyward Peaks</button></nav></div>
+<div class="layout">
+<section class="panel" id="stage" aria-label="Playable level">
+<div class="screen"><canvas id="gameCanvas" width="640" height="400" tabindex="0" aria-label="Pixel Hop Twins. Move with arrows and jump with Space."></canvas><div id="ready">Move, jump or press Enter</div></div>
+<div class="touch"><button data-key="ArrowLeft" aria-label="Move left">◀</button><button data-key="ArrowRight" aria-label="Move right">▶</button><button data-key="Space">Jump</button></div>
+<div class="status"><div class="row"><span id="current" data-side="A">A / ORIGINAL</span><span id="clock">0.00 s</span></div>
+<div class="transport"><button id="pause"><svg viewBox="0 0 24 24"><path d="M8 6v12m8-12v12" stroke-width="3"/></svg><span>Pause</span></button><button id="reset"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M4 10a8 8 0 1 1 1 8"/></svg>Restart</button></div></div>
+</section>
+<aside class="panel">
+<div class="switcher"><h2>Compare layouts</h2><div class="choice">
+<button id="pickA" data-side="A" aria-pressed="true"><b>A</b>Original</button><button id="pickB" data-side="B" aria-pressed="false"><b>B</b>Redesign</button><button id="pickC" data-side="C" aria-pressed="false"><b>C</b>Explore</button></div>
+<p class="explain" id="layoutHint"></p></div>
+<div class="group"><div class="label">Best progress <small>Clear score</small></div><div class="runs">
+<div data-side="A"><div class="line"><strong>A</strong><span class="num" id="triesA">No attempts</span><b id="bestA">—</b></div><div class="meter"><i id="barA"></i></div></div>
+<div data-side="B"><div class="line"><strong>B</strong><span class="num" id="triesB">No attempts</span><b id="bestB">—</b></div><div class="meter"><i id="barB"></i></div></div>
+<div data-side="C"><div class="line"><strong>C</strong><span class="num" id="triesC">No attempts</span><b id="bestC">—</b></div><div class="meter"><i id="barC"></i></div></div>
+</div><div id="secret" aria-live="polite">Undiscovered</div></div>
+<div class="group replay">
+<div class="action"><button id="watch">▶ Watch route</button><select id="path" aria-label="Route to reveal in the demonstration"><option value="direct">Direct</option><option value="ridge">High route</option><option value="cache">Secret</option></select></div>
+<div class="action"><button id="echo" disabled>Replay my inputs</button><select aria-label="Replay destination" id="target"><option value="A">On A</option><option value="B">On B</option><option value="C">On C</option></select></div>
+<p id="reply" aria-live="polite">After a run, test your exact inputs on the other layout. Replays leave your results untouched.</p>
+</div>
+<div class="group more"><button id="details" class="details" aria-expanded="false" aria-controls="diagnosis">Reveal maps &amp; diagnosis <span>+</span></button></div>
+</aside></div>
+<div class="tags"><span><kbd>A</kbd> <kbd>D</kbd> / <kbd>←</kbd> <kbd>→</kbd> Move</span><span><kbd>Space</kbd> Jump</span><span><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> Layout</span><span><kbd>R</kbd> Restart</span><span><kbd>P</kbd> Pause</span><span><kbd>M</kbd> Sound</span><span><kbd>Enter</kbd> Start / continue</span></div>
+<section id="diagnosis" class="panel diag" hidden>
+<h2 id="studyTitle"></h2><p>The same game runs all three layouts. A is the original. B revises the terrain. C keeps B below and adds a vertical branch, spikes and gems above it.</p>
+<div class="maprow" data-side="A"><span class="chip">A</span><div class="plots"><canvas width="1920" height="384" id="mapA" aria-label="Original map"></canvas></div></div>
+<div class="maprow" data-side="B"><span class="chip">B</span><div class="plots"><canvas width="1920" height="384" id="mapB" aria-label="Revised map"></canvas></div></div>
+<div class="maprow" data-side="C"><span class="chip">C</span><div class="plots"><canvas width="1920" height="768" id="mapC" aria-label="Exploration map with bonus path"></canvas></div></div>
+<div class="pair"><div><h3>What changed</h3><p id="finding"></p></div><div><h3>What the test measured</h3><p id="measure"></p></div></div>
+<details><summary>Method and limitations</summary><p>The A/B opening test uses 4,536 rightward input sequences at 60 Hz. A pass means reaching solid ground alive with the player’s center past the first gap within 183 steps. A one-way platform alone does not count. These counts measure tolerance to a fixed set of timings. They do not estimate a human win rate.</p>
+<p>For C, the direct route uses B’s inputs. The two routes upstairs use separate recordings. Testing shifts jump timing, then varies horizontal inputs as well. Some individual jumps upstairs are forgiving. The entire trip requires more turns and precise landings. Scores in the panel count points earned during a single successful attempt. Replays do not earn records.</p>
+<p>A side hit can cost two lives in one update in the original game. The comparison keeps that behavior. A lower floor changes the first patrol’s path without changing its rules. Restart and layout selection begin a fresh trial. The clock waits for movement, a jump or Enter. Press Enter and stand still to repeat the patrol test. The bars track your farthest horizontal position toward the flag, with 100% reserved for a clear.</p></details>
+</section>
+<div class="footer"><span>Pixel Hop Twins by <a href="https://github.com/stm1978/retro-platformer" target="_blank" rel="noopener noreferrer">stm1978</a> · MIT code / CC0 assets</span><span>Level Design Techniques &nbsp; / &nbsp; LordRasier</span></div>
+</main><script>__SCRIPT__</script></body></html>

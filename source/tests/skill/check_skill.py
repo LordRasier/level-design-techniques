@@ -16,11 +16,18 @@ class SkillContract(unittest.TestCase):
     def test_entrypoint_metadata_and_budget(self):
         text = (SKILL / 'SKILL.md').read_text(encoding='utf-8')
         front, body = text.split('---', 2)[1:]
-        for field in ('name: level-design-techniques', 'license: MIT', 'author: LordRasier', 'version: "0.1"'):
+        for field in ('name: level-design-techniques', 'license: MIT', 'author: LordRasier', 'version: "1.0.0"'):
             self.assertIn(field, front)
         description = re.search(r'^description: "([^\n]+)"$', front, re.M).group(1)
         self.assertLessEqual(len(description), 250)
         self.assertLess(len(body.split()), 650, 'Keep the entrypoint below the hard token budget')
+
+    def test_reproduction_includes_reachability_and_separate_setup(self):
+        entry = (SKILL / 'SKILL.md').read_text(encoding='utf-8').lower()
+        for concept in ('test state', 'actual start', 'automatic triggers', 'unreachable',
+                        'separate test setup', 'unknown'):
+            with self.subTest(concept=concept):
+                self.assertIn(concept, entry)
 
     def test_exact_catalog_rows_and_distinct_checks(self):
         expected = entries(CATALOG.read_text(encoding='utf-8'))

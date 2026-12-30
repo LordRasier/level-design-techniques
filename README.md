@@ -2,14 +2,15 @@
 
 **Design a level around what the player can see, reach and choose.** This portable Codex skill covers 55 techniques for 2D and 3D games. Use it to plan a place from its theme, diagnose an existing route or test one change while keeping the controls and mechanics fixed.
 
-[Skill only](level-design-techniques.zip) · [Complete offline package](Level-Design-Complete.zip) · [55 techniques](Level-Design-Catalog.md) · [Spatial guide](Spatial-Design-Guide.md) · [Research](Level-Design-References.md) · [Licenses](#licenses)
+**v1.0.0** · [Skill only](level-design-techniques.zip) · [Complete offline package](Level-Design-Complete.zip) · [55 techniques](Level-Design-Catalog.md) · [Spatial guide](Spatial-Design-Guide.md) · [Research](Level-Design-References.md) · [Licenses](#licenses)
 
 ## Start here
 
-Download and extract the complete package before opening the HTML files. The gallery, both games and their assets run locally. GitHub's file viewer shows the source of HTML files.
+Download and extract the complete package before opening the HTML files. The gallery, both games and the scripted Tideworks viewer run locally. Tideworks needs WebGL 2. GitHub's file viewer shows the source of HTML files.
 
 | Open locally | Try this |
 | --- | --- |
+| [Tideworks](Tideworks.html) | Compare two ports that differ by one bridge. Follow the cube to Gate B, then isolate a powered-off gate or an unlit beacon. Switch to Dry Dock to test recovery after a drop. |
 | [Study gallery](Level-Design.html) | Filter the 55 paired Blender studies by symptom, family or view. Use the frame controls to compare contact, travel and sightlines. |
 | [Mosslight House](Forest-House.html) | Explore a 3D forest and an abandoned house. Cross the river by two routes and follow the traces inside. |
 | [Pixel Hop Twins A/B/C](Retro-Platformer/Pixel-Hop-ABC.html) | Compare two platforming levels with three layouts each. Replay your own inputs on another layout. |
@@ -21,6 +22,12 @@ Extract [the skill ZIP](level-design-techniques.zip) and place its `level-design
 Try this prompt in a new session.
 
 > Use $level-design-techniques to diagnose why players keep missing the upper exit of a flooded train station. Keep the current movement and camera. Sketch two layouts, explain the station’s normal flow, then pick one spatial change and define a test for the return journey.
+
+### Check whether a test can happen in play
+
+In [Tideworks](Tideworks.html), select **Start** and **Play**. The northern route crosses the generator, so the gate is already open by the time the cube arrives. The southern bridge bypasses the generator. Select **B · Power off** to compare the same condition on both sides. The northern case requires a separate starting state.
+
+**C · Beacon dark** isolates the bridge before ignition. Entering C normally lights the beacon immediately. This check holds the arrival trigger back. Use the timeline to return to ordinary travel. The viewer illustrates connectivity and does not measure player discovery.
 
 ## Study a decision
 

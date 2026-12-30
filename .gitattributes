@@ -5,3 +5,7 @@
 *.png binary
 *.mp4 binary
 *.zip binary
+
+# Preserve the CRLF guide and treat the bundled offline viewer as generated media.
+/skills/level-design-techniques/SKILL.md whitespace=cr-at-eol
+/Tideworks.html -diff linguist-generated=true

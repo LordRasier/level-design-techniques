@@ -4,47 +4,42 @@ description: "Trigger: spatial level diagnosis, route readability, themed layout
 license: MIT
 metadata:
   author: LordRasier
-  version: "0.1"
+  version: "1.0.0"
 ---
 
 # Level Design Techniques
 
 ## Activation Contract
 
-Use for a specific spatial symptom, one of the 55 techniques, or a coherent place-to-layout proposal. Complement `level-design` for overall blockout practice. Route controller, camera or attack-behavior changes through [ownership](references/ownership.md); do not activate this skill for those changes alone.
+Diagnose or design spatial decisions in 2D and 3D. Use [ownership](references/ownership.md) for boundaries with mechanics, attacks or camera work.
 
 ## Hard Rules
 
-- Preserve the established movement, camera, input, collision and attack rules for a spatial comparison. Name new mechanic dependencies separately.
-- Distinguish observation, measurement, hypothesis and proposal. Rendered studies do not establish playability. Never invent playtest results.
-- Preserve IDs, names and study priorities. Select the smallest relevant set; do not apply all 55 to every level.
-- Treat themes and archetypes as examples, not limits. Derive space from the current brief and existing abilities.
+Keep movement, input, camera, collision and attack rules fixed. Flag dependencies. Separate observation, measurement, inference and proposal. A render cannot prove playability. Preserve all 55 IDs, names and study priorities.
+
+Trace each test state from the actual start, including automatic triggers. For unreachable states, specify a separate test setup. Flag unknowns when evidence is missing.
 
 ## Decision Gates
 
-Read [method](references/method.md) for mode, genre and dimension. Load only the needed family.
-
-| Symptom | Recipes |
-| --- | --- |
-| Unfair first lesson, abrupt demand, no recovery | [01–06 Learning](references/techniques-01-learning.md) |
-| Fatigue, congestion, long retries, supplies too late | [07–11 Pacing](references/techniques-02-pacing.md) |
-| Missed jumps, unclear platforms, waits and falls | [12–21 Traversal](references/techniques-03-traversal.md) |
-| Wrong turns, unreadable exits, inconsistent cues | [22–27 Guidance](references/techniques-04-guidance.md) |
-| Meaningless branches, locks, commitment, backtracking | [28–35 Exploration](references/techniques-05-exploration.md) |
-| Lost orientation, hidden ascent, ambiguous depth | [36–44 Views](references/techniques-06-views.md) |
-| Entry pressure, dominant positions, poor circulation | [45–55 Encounters](references/techniques-07-encounters.md) |
+- **Diagnose.** Trace the actual goal, abilities, view, scale and states to the first divergence. Test a competing cause. Stop before editing.
+- **Propose.** Derive layout from local use, flows and player choices. Themes are examples. For new places compare two organizations in plan and section. Separate proximity, access, visibility and prerequisites. Stop at a proposal.
+- **Implement or test.** Use [validation](references/validation.md). Follow project conventions. Edit only as authorized, retaining baseline and rollback. Report failed tests before repairs.
 
 ## Execution Steps
 
-1. Identify mode: diagnose, propose, implement or test. Inspect the existing route, objective, abilities, view and units; label missing evidence.
-2. Trace the place's normal process and player decision. Separate proximity, access, visibility and state prerequisites. For a new level, compare two spatial organizations before detail.
-3. Select IDs from the symptom. State a competing cause, one changed variable and an observable pass/fail criterion. Follow [validation](references/validation.md).
-4. For diagnosis or planning, report and stop. For authorized implementation, use the project's tools and blockout conventions; preserve a baseline and rollback. Recheck state changes, recovery and both approaches.
+Pick the fewest relevant IDs. Read only the matching guides.
+
+- [01–06 Lessons, recovery](references/techniques-01-learning.md) · [07–11 Pace, resources](references/techniques-02-pacing.md)
+- [12–21 Jumps, timing, falls](references/techniques-03-traversal.md) · [22–27 Signs, turns](references/techniques-04-guidance.md)
+- [28–35 Gates, branches, returns](references/techniques-05-exploration.md) · [36–44 Depth, reveal](references/techniques-06-views.md)
+- [45–55 Encounters, cover](references/techniques-07-encounters.md)
+
+Name a rival cause, one spatial change and observable pass/fail. Check the last reversible view, both approaches, state changes, recovery and return.
 
 ## Output Contract
 
-Return intent, mode, selected IDs, spatial change, owner, preserved constraints, proposed or measured outcomes, reproduction steps and unresolved risk. Use the [worksheet](assets/spatial-design-worksheet.md) when a structured plan helps; do not require an artifact for a simple diagnosis.
+Report intent, mode, IDs, owner, constraints, change, reproduction, evidence or prediction and remaining risk.
 
 ## References
 
-Use [archetypes](references/archetypes.md) for theme translation, [forest to house](references/forest-house.md) for a worked original plan and [sources](references/sources.md) for attribution and limits. Media galleries and Blender are optional companions, never runtime dependencies.
+For complex layouts or genre and projection choices use [method](references/method.md). Optional [archetypes](references/archetypes.md), [example](references/forest-house.md), [worksheet](assets/spatial-design-worksheet.md) and [sources](references/sources.md).
